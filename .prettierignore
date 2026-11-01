@@ -1,0 +1,7 @@
+.next/
+node_modules/
+test-results/
+playwright-report/
+public/pdf.worker.min.mjs
+package-lock.json
+next-env.d.ts
