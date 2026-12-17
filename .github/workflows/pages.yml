@@ -22,6 +22,8 @@ jobs:
           node-version: 24
           cache: npm
       - uses: actions/configure-pages@v5
+        with:
+          cname: oyasumi.genisisiq.com
       - run: npm ci
       - run: npm run build
         env:
