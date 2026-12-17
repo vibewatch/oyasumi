@@ -19,9 +19,9 @@ npm run dev
 
 ## GitHub Pages
 
-在线地址：<https://huangyingting.github.io/oyasumi/>。
+在线地址：<https://oyasumi.genisisiq.com/>。
 
-推送到 `main` 后，`.github/workflows/pages.yml` 自动构建静态页面并发布。仓库的 Pages 来源需设为 GitHub Actions。静态构建使用 `GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/oyasumi npm run build`，产物在 `out/`；本地开发和普通 Next.js 部署不设置这些变量。字体、PDF worker 和跨工具链接均支持该子路径。
+推送到 `main` 后，`.github/workflows/pages.yml` 自动构建静态页面并发布。仓库的 Pages 来源需设为 GitHub Actions。静态构建使用 `GITHUB_PAGES=true npm run build`，产物在 `out/`；本地开发和普通 Next.js 部署不设置这些变量。自定义域名由 `public/CNAME` 配置，字体、PDF worker 和跨工具链接均使用站点根路径。
 
 `handoff/` 中的本地历史与源码备份不提交到公开仓库；功能交接说明保留在 `HANDOFF.md`。在线发布不代表尚缺的功能已经实现。
 
